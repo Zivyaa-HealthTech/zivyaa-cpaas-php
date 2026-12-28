@@ -1,0 +1,9 @@
+{
+    "name": "zivyaa/cpaas",
+    "description": "Zivyaa CPaaS for PHP: email and WhatsApp from your own server",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://cpaas.zivyaa.in/docs",
+    "require": { "php": ">=8.1", "ext-curl": "*", "ext-json": "*" },
+    "autoload": { "psr-4": { "Zivyaa\\Cpaas\\": "src/" } }
+}
