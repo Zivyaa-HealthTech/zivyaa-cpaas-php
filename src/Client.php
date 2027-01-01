@@ -10,7 +10,7 @@ namespace Zivyaa\Cpaas;
  */
 final class Client
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
     /** A longer wait than this is yours to decide on: the refusal is given to you, with retryAfter. */
     private const LONGEST_WAIT = 60;
 
